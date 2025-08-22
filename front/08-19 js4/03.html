@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="number" id="nai" placeholder="나이를 입력하시오.">
+    <button onclick="age()">입력</button>
+    <hr>
+    <p id="answer"></p>
+    <script>
+        const $result = document.getElementById('result');
+        const $nai = document.getElementById('nai');
+
+        function age() {
+            const nai = $nai.value;
+            const result = (18 > nai || 18 < nai) ? '성인입니다' : '미성년자입니다' ;
+            document.getElementById('answer').innerHTML = result;
+        }
+    </script>
+</body>
+</html>

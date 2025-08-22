@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="on()" id="on1">Turn on the light</button>
+
+    <img id="light">
+
+    <button onclick="off()" id="off1">Turn off the light</button>
+
+    <script>
+        
+        const $light = document.getElementById("light")
+        const $on1 = document.getElementById("on1")
+        const $off1 = document.getElementById("off1")
+        $light.src="https://www.w3schools.com/js/pic_bulboff.gif";
+        $light.style.visibility = "hidden";
+
+        function on() {
+            $light.src="https://www.w3schools.com/js/pic_bulbon.gif";
+            $on1.style.visibility = "hidden";
+            $off1.style.visibility = "inline";
+        }
+
+        function off() {
+            $light.src="https://www.w3schools.com/js/pic_bulboff.gif";
+            $off1.style.visibility = "hidden";
+            $on1.style.visibility = "inline";
+        }
+// 미완성
+    </script>
+</body>
+</html>

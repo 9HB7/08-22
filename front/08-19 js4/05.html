@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="number" id="kor" placeholder="국어 점수">
+    <input type="number" id="eng" placeholder="영어 점수">
+    <button onclick="calc()">입력</button>
+    <hr>
+    <p id="score"></p>
+    <script>
+        const $kor = document.getElementById("kor");
+        const $eng = document.getElementById("eng");
+
+        function calc() {
+            const kor = +$kor.value;
+            const eng = +$eng.value;
+            const result = (kor+eng)/2 >= 70 ? '합격입니다':'불합격입니다';
+            // 왜 자꾸 합격이라고만 뜨는걸까? = console.log했을때 NaN 나온다 = 문자열로 인식되었기 때문
+            document.getElementById("score").innerHTML = result;
+        }
+    </script>
+</body>
+</html>

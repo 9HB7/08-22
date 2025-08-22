@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let a = 10;
+        ++a;          // 전위 (prefix)
+        let b = 10;
+        b++;          // 후위 (postfix)
+        a+b;          // 중위 (infix) 인간의 수식,계산불가능
+        
+        // 단독으로 사용 할 때엔 차이가 없음
+
+        let x=10, y=10;
+        const i = ++x; // 전위는 증감 후 대입
+        const j = y++; // 후위는 대입 후 증감
+
+        // i : 11, j : 10, x : 11, y : 11
+    </script>
+</body>
+</html>

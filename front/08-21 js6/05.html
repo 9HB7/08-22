@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>입력을 받아서 출력하기</title>
+</head>
+<body>
+    <div id="app">
+        <input type="text" id="name">
+        <select id="role">
+        <option disabled selected value="0">역할 선택</option>
+        <option>랩</option>
+        <option>댄스</option>
+        <option>보컬</option>
+        </select>
+        <button onclick="add();">입력</button>
+        <hr>
+        <ul id="member">
+        </ul>
+    </div>
+    <script>
+        const members = [];
+        const $name = document.getElementById('name');
+        const $role = document.getElementById('role');
+        const $member = document.getElementById('member');
+
+        function add() {
+            const name = $name.value;
+            const role = $role.value;
+            members.push({name,role});
+            //console.log(members)
+            출력();
+        };
+
+        function 출력() {
+            let html = '';
+            for(const member of members) {
+                html+=`<li>${member.name} ${member.role}</li>`
+            }
+            $member.innerHTML = html;
+        };
+    </script>
+</body>
+</html>

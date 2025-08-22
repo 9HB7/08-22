@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>판정</h1>
+    <input type="text" id ="val">
+    <hr>
+    <button onclick="calc()">판정</button>
+    <p id="target"></p>
+    <script>
+        const $target = document.getElementById('target');
+        const $val = document.getElementById('val');
+
+        function calc() {
+        const val = $val.value;
+        const target = (val%2==0)? '짝수' : '홀수' ;
+        document.getElementById('target').innerHTML = target;
+                }
+    </script>
+</body>
+</html>

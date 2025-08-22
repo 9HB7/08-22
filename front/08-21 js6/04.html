@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>분류</title>
+    <style>
+        .쓰리 {color: red;}
+        .댄스 {color: blue;}
+        .보컬 {color: green;}
+    </style>
+</head>
+<body>
+    <ul id="member">
+    </ul>
+    <script>
+        const members = [
+            {name:'방찬', birth:'97', racha:'쓰리'},
+            {name:'리노', birth:'98', racha:'댄스'},
+            {name:'창빈', birth:'99', racha:'쓰리'},
+            {name:'현진', birth:'00', racha:'댄스'},
+            {name:'한', birth:'00', racha:'쓰리'},
+            {name:'필릭스', birth:'00', racha:'댄스'},
+            {name:'승민', birth:'00', racha:'보컬'},
+            {name:'아이엔', birth:'01', racha:'보컬'},
+        ];
+
+        const $member = document.getElementById('member');
+        let html ='';
+        
+        for (const member of members) {
+            if (member.racha==='쓰리'){
+
+                html+=`<li class = 쓰리>${member.name} ${member.birth}년생 ${member.racha}라차</li>`;
+            }
+            else if (member.racha==='댄스'){
+
+                html+=`<li class = 댄스>${member.name} ${member.birth}년생 ${member.racha}라차</li>`;
+            }
+            else if(member.racha==='보컬')
+
+                html+=`<li class = 보컬>${member.name} ${member.birth}년생 ${member.racha}라차</li>`;
+            };
+
+        $member.innerHTML = html;
+    </script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>테이블</title>
+    <style>
+        /*하위, 자손 선택자(descendent)*/
+        /*자식 선택자*/
+        #page table, td, th { border: 1px solid lightblue; border-collapse: collapse;}
+        #page table {width: 150px;}
+        #page td {text-align: center;}
+    </style>
+</head>
+<body>
+    <!--
+         sematic markup
+         thead,tbody,tfoot
+    -->
+         <div id="page">
+            <!-- div는 구역을 나누기 위한 목적, 공동작업 시 각자 할당 구역을 나누는게 중요
+             width: 150px; = 표의 너비를 150px로
+             text-align: center; = 가운데 정렬
+            -->
+    <table>
+        <caption>명단</caption>
+        <thead>
+        <tr>
+            <th>이름</th>
+            <th>나이</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td>크리스</td>
+            <td>20</td>
+        </tr>
+        <tr>
+            <td>사라</td>
+            <td>23</td>
+        </tr>
+        </tbody>
+    </table>
+         </div>
+</body>
+</html>

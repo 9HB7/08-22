@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bmi</title>
+</head>
+<body>
+    <input type="number" id="키" placeholder="키를 입력하시오.">
+    <input type="number" id="체중" placeholder="체중을 입력하시오.">
+    <button onclick="calc()">계산</button>
+    <hr>
+    <p id="result"></p>
+    <script>
+        function calc(){
+            const 키 = document.getElementById('키').value;
+            const 체중 = document.getElementById('체중').value;
+            const 키1 = (키*0.01);
+            const bmi = 체중/(키1*키1);
+            const result = (bmi <= 23 )? "정상체중입니다." : "과체중입니다.";
+            document.getElementById('result').innerHTML = result;
+        }
+    </script>
+</body>
+</html>

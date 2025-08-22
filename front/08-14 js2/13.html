@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>증감연산자</title>
+</head>
+<body>
+    <input type="number" id="val">
+    <button onclick="va2()">+ 1</button>
+    <hr>
+    <p>값<span id="target"></span></p>
+
+    <script>
+
+      const $val = document.getElementById("val");
+      const $target = document.getElementById("target");
+
+        function va2() {
+
+          let val = Number($target.innerHTML);
+          const result = (val + 1);
+          document.getElementById('target').innerHTML = result;
+        }
+    </script>
+</body>
+</html>

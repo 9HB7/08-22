@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>엄격모드</title>
+</head>
+<body>
+    <script>
+        // legacy vs ES6(ECMAScript)
+        'use strict'
+
+        // 숫자형변환
+        const a = "10.33";
+        console.log(Number(a)); // Number로 변환
+        console.log(parseInt(a)); // '정수 부분'만 추출
+        console.log(parseFloat(a));
+
+        // 문자형변환
+        const b = 100;
+        console.log(String(b)); // ==console.log(b+"");
+    </script>
+</body>
+</html>

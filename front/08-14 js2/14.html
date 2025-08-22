@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>카운터</h1>
+    <h2 id="target">0</h2>
+    <hr>
+    <button onclick="inc();">+ 1</button>
+    <button onclick="reset();">reset</button>
+
+    <script>
+        let target = 0;
+        const $target = document.getElementById('target');
+        $target.innerHTML = target;
+
+        function inc() {
+            target++;
+            $target.innerHTML = target;
+        };
+
+        function reset() {
+            target = 0;
+            $target.innerHTML = target;
+        };
+    </script>
+</body>
+</html>

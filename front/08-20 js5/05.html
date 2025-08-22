@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const elements = [100, 70, 60, 55 ,90] ;
+        for(const element of elements) {
+            console.log(element);
+        }
+
+        let count = 0;
+
+        for(const element of elements) {
+            if(element>70){
+                count++;
+            } else {
+            }
+        }
+        console.log("합격자",count);
+
+        let plus = 0;
+        for(const element of elements) {
+                plus+=element;
+                count++;
+            }
+        console.log("합계",plus);
+        // console.log(`합계${plus}`);
+        console.log(`개수 : ${count}`);
+        console.log(`평균 : ${plus/count}`);
+    </script>
+</body>
+</html>

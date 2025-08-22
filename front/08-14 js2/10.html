@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>국어점수와 영어점수의 총점과 평균을 구하는 html</title>
+</head>
+<body>
+    <input type="number" id="kor" placeholder="국어 성적" min="0" max="100"><br/>
+    <input type="number" id="eng" placeholder="영어 성적" min="0" max="100"><br/>
+    <button onclick="calc()">출력</button>
+    <hr>
+    <p>총점 : <span id="total"></span></p>
+    <hr>
+    <p>평균 : <span id="average"></span></p>
+    <hr>
+    <script>
+        
+        function calc() {
+            const input1 = document.getElementById("kor").value;
+            const input2 = document.getElementById("eng").value;
+            const kor = Number(input1);
+            const eng = Number(input2);
+
+
+            // 입력값 검사
+             if (isNaN(kor) || isNaN(eng)) {
+                alert("모든 과목 점수를 입력하세요.");
+                return;
+            }
+            if (kor < 0 || kor > 100 || eng < 0 || eng > 100) {
+                alert("점수는 0 이상 100 이하만 입력 가능합니다.");
+                return;
+            }
+            const total = kor + eng;
+            const average = (kor + eng)/2;
+
+
+            document.getElementById("total").innerHTML = total;
+            document.getElementById("average").innerHTML = average;
+        }
+    </script>
+</body>
+</html>

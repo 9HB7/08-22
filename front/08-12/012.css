@@ -1,0 +1,27 @@
+<style>
+* { margin: 0; padding: 0; }
+        /* 전체 (universal) 선택자 : 0 = resrt (과격한 방법),
+        주로 문서의 여백,글꼴,크기 등 기본 스타일을 초기화 할 때 사용
+        우선순위 낮음 */
+        #bunsik ul li {
+            display: inline-block;
+            font-size: 2em;
+            text-align: center;
+            width: 150px;
+            height: 40px;
+            line-height: 40px;
+        }
+        #bunsik ul li a {
+            text-decoration: none;
+            color: black;
+            display: block;
+        }
+        #bunsik ul {
+            background-color: rgb(232, 250, 195);
+            margin: 2px; padding: 2px;
+        }
+        #bunsik ul li a:hover {
+            background-color: rgb(206, 252, 163);
+            color: rgb(255, 0, 0);
+        }
+</style>

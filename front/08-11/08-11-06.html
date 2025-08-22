@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>inline-block</title>
+    <style>
+        #menu>ul{ padding: 0px;}
+        #menu>ul>li { 
+            width: 100px;
+            display: inline-block;
+            border: 5px solid red;
+            text-align: center;
+            border-radius: 50px;
+            height: 30px; line-height: 30px; /* 텍스트가 한 줄 일때, 높이와 줄 간격을 동일하게하면 수직,수평 중앙배치가 가능 */
+        }
+        /* 상태에 대한 선택 : 가상 클래스 선택자 */
+        #menu>ul>li:hover {
+            background-color: crimson;
+            color: gold;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div id="menu">
+        <ul>
+        <li>짜장면</li>
+        <li>짬뽕</li>
+        <li>삼선우동</li>
+        <li>잡채밥</li>
+    </ul>
+    </div>
+    
+</body>
+</html>

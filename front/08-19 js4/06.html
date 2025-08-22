@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- 비교연산 : 조건 1개
+         논리연산 : 조건들을 연결
+                   && - 논리곱 (하나라도 거짓이면 거짓), || - 논리합 (하나라도 참이면 참)
+                   0이면 거짓, 0이 아니면 참
+    -->
+<script>
+    console.log(true && true && true && false); // false (끝까지 다 계산)
+    console.log(false && true && true && true);
+    // false (첫번째 false까지만 계산해도 false임) = 논리연산은 끝까지 계산하지 않아도 됨
+    console.log(true || false || false || false); // 첫번째 true || 까지만 보아도 true 
+</script>
+</body>
+</html>

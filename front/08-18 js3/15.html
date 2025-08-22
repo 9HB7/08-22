@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>요금 계산</title>
+</head>
+<body>
+    <input type="number" id="nai" placeholder="나이를 입력하시오">
+    <button onclick="chul()">입력</button>
+    <hr>
+    <p id="result"></p>
+    <script>
+        function chul() {
+            const nai = document.getElementById('nai').value;
+            const result = (25>nai || nai>=65)? "무료입니다." : "3000원입니다."; // && : 그리고(and), || : 또는(or)
+            document.getElementById('result').innerHTML = (result);
+        }
+    </script>
+</body>
+</html>

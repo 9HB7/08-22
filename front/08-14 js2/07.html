@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input id="radius">
+    <button onclick="calc()">계산하기</button>
+    <input id="PI" value="3.14">
+    <p id="target"></p>
+    <script>
+        function calc() { 
+          const $radius = document.getElementById('radius');
+          const $PI = document.getElementById('PI');
+          const radius = document.getElementById('radius').value;
+          const PI = document.getElementById('PI').value;
+          document.getElementById('target').innerHTML = radius * PI ** 2
+        }
+    </script>
+
+    <!--
+    <input id="radius" value="5">
+    <p id="target"></p>
+    <script>
+        const radius = document.getElementByID('radius').value;
+        const PI = 3.14;
+        const 면적 = rdius * PI * PI;
+        document.getElementByID('target').innerHTML = 면적;
+    </script>
+    -->
+</body>
+</html>

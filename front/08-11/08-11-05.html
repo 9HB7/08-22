@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p {
+            width: 100px;
+            margin: 0 auto;
+            /* 
+            block요소
+            width가 적용되지만, 오른쪽 빈 공간은 margin이 잡힘
+            0 auto룰 지정하면 상하 마진은 0, 오른쪽 빈 공간이 좌우로 나뉘면서 가운데 정렬이 됨 (width값을 주어야 함)
+            text-align: center = block요소의'내용'자체의 위치가 가운데로 오게 하는 것이므로 개념이 다름
+            부모의 100%를(해당 줄을)차지하는 요소
+            ex) div, p , ul, ol, li ...
+            */
+        }
+        span {
+            width: 200px;
+            margin: 0 auto;
+            /*
+            inline요소
+            너비(내용)만큼 차지하는 요소이기 때문에 width가 적용되지 않음 (마진이 존재하지 않음)
+            inline요소는 가운데 정렬이라는 개념이 없음
+            ex) span, a, img ...
+            */
+        }
+    </style>
+</head>
+<body>
+    <p>aaaa</p>
+    <p>bbbb</p>
+    <span>cccc</span>
+    <ul>
+        <li>123</li>
+        <li>123</li>
+    </ul>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .blue { color: blue;}
+        .green { color: green;}
+        .red { color: red;}
+    </style>
+</head>
+<body>
+    <div>
+    <input type="number" id="score" placeholder="점수를 입력하세요">
+    <button onclick="등급();">입력</button>
+    <hr>
+    <div id="grade"><span id="result"></span> 입니다.</div>
+    </div>
+
+    <script>
+    
+    function 등급() {
+    const $result = document.getElementById('result');
+    const score = +document.getElementById('score').value;
+    let message;
+
+    if (score > 100 || score < 0) {
+        alert('점수는 0 ~ 100사이의 숫자만 입력하시오.');
+        document.getElementById('score').focus();
+        return;
+    };
+
+    if (score >= 90) {
+        message = `<span class="blue">A 등급</span>`;
+    } else if (score >= 80) {
+        message = `<span class="green">B 등급</span>`;
+    } else if (score >= 70) {
+        message = `<span class="green">C 등급</span>`;
+    } else if (score >= 60) {
+        message = `<span class="green">D 등급</span>`;
+    } else {
+        message = `<span class="red">F 등급</span>`;
+    }
+
+    $result.innerHTML = message;
+    };
+</script>
+</body>
+</html>

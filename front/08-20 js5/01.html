@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>조건문 : if, switch</title>
+    <style>
+        .blue { color: blue;}
+        .green { color: green;}
+        .red { color: red;}
+    </style>
+</head>
+<body>
+    <!-- if(조건) { 
+
+    } else lf(조건) {
+
+    } else {
+
+    }
+    js는 버전에 따라 문법이 달라진다
+-->
+<div id="result"></div>
+
+<script>
+
+    var jumsu=75;
+    const $result = document.getElementById('result');
+
+    if (jumsu>=90) { // ES6의 {} scope, (const, let)
+        var message = `<p class = 'blue'>${jumsu}점으로 우수입니다</p>`; // funtion,var 는 ES5의 scope
+    } else if (jumsu>=70) {
+        var message = `<p class = 'green'>${jumsu}점으로 합격입니다</p>`;
+    } else {
+        var message = `<p class = 'red'>${jumsu}점으로 불합격입니다</p>`;
+    }
+
+    $result.innerHTML = message;
+    // const를 적용하면 message가 잡히지않아서 오류가 나서 var을 썼음
+    // 변수를 let message로 선언하고 {}내의 const를 지우면 실행가능
+    // 변수는 scope내에서만 살 수 있다?
+
+</script>
+</body>
+</html>

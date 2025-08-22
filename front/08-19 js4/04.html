@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="num" placeholder="점수를 입력하시오.">
+    <button onclick="qwer()">입력</button>
+    <hr>
+    <p id="score"></p>
+    <script>
+        const $num = document.getElementById('num');
+
+        function qwer() {
+            const num = $num.value;
+            const result = 70<=num ? '합격입니다' : '불합격입니다';
+            document.getElementById('score').innerHTML = result;
+        }
+    </script>
+</body>
+</html>

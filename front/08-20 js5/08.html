@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<!-- 할 일을 입력 받아 ul,li로 출력하시오
+     입력 내용없이 버튼을 클릭하면 스킵하시오. -->
+ <input type="text" id="todo">
+ <button onclick="put();">입력</button>
+ <hr>
+<ul id="target"></ul>
+<script>
+
+    const ar = [];
+    const $todo = document.getElementById('todo');
+    const $target = document.getElementById('target');
+
+    function put() {
+        if ($todo.value===""){
+        return;}
+        const todo = $todo.value;
+        $todo.value = '';
+        $todo.focus();
+        ar.push(todo);
+
+        let html = ``;
+        for(const el of ar) {
+            html+=`<li>${el}</li>`;
+        }
+
+        $target.innerHTML = html;
+    }
+    
+</script>
+</body>
+</html>

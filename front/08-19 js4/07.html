@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="pay" placeholder="급여를 입력하시오.">
+    <input type="text" id="month" placeholder="근무 기간을 입력하시오">
+    <button onclick="money()">총 수령액</button>
+    <button onclick="tax()">세금 계산</button>
+    <hr>
+    <p>총 수령액 : <span id="target">0</span> 원</p>
+    <hr>
+    <p>세금 계산 : <span id="target2">0</span> 원</p>
+    <!-- 
+    <p>수령액:<span id="target"></span>원, 소득세:<span id=target2></span>원</p>
+    -->
+     <script>
+        const $pay = document.getElementById('pay');
+        const $month = document.getElementById('month');
+
+        function money() {
+            const pay = +$pay.value;
+            const month = +$month.value;
+            const result = pay*month ;
+            document.getElementById('target').innerHTML = result;
+        }
+
+        function tax() {
+            const pay = +$pay.value;
+            const month = +$month.value;
+            const result = (pay*month)*0.033 ;
+            document.getElementById('target2').innerHTML = result;
+        }
+     </script>
+</body>
+</html>
+
+     <!--  gpt한테 물어본 함수를 하나로 줄이는 방법
+
+     <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="pay" placeholder="급여를 입력하시오.">
+    <input type="text" id="month" placeholder="근무 기간을 입력하시오">
+    <button onclick="calc('money')">총 수령액</button>
+    <button onclick="calc('tax')">세금 계산</button>
+    <hr>
+    <p>총 수령액 : <span id="target">0</span> 원</p>
+    <hr>
+    <p>세금 계산 : <span id="target2">0</span> 원</p>
+
+    <script>
+        const $pay = document.getElementById('pay');
+        const $month = document.getElementById('month');
+
+        function calc(type) {
+            const pay = +$pay.value;
+            const month = +$month.value;
+            const total = pay * month;
+
+            if (type === 'money') {
+                document.getElementById('target').innerText = total;
+            } else if (type === 'tax') {
+                document.getElementById('target2').innerText = total * 0.033;
+            }
+        }
+    </script>
+</body>
+</html> 
+
+     -->
